@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "readings": {
+      ".read": true,
+      ".write": true,
+      "current": {
+        ".indexOn": ["timestamp"]
+      },
+      "history": {
+        ".indexOn": ["timestamp"]
+      }
+    },
+    "alerts": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["timestamp"]
+    },
+    "notifications": {
+      ".read": true,
+      ".write": true
+    },
+    "system": {
+      ".read": true,
+      ".write": true
+    },
+    "sensorData": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["timestamp"]
+    }
+  }
+}
